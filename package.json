@@ -42,5 +42,8 @@
   },
   "engines": {
     "node": ">=22.22.3"
+  },
+  "resolutions": {
+    "glob": "^14.0.6"
   }
 }
